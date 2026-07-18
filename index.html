@@ -1,0 +1,853 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NutriBox Escolar</title>
+
+    <!-- Iconografía Material Symbols importada desde Google (se mantiene solo para íconos) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+    <!-- Tipografía: se usa una pila de fuentes del sistema (ver styles.css), sin depender de Google Fonts -->
+
+    <!-- Vinculación con la hoja de CSS externa para el diseño visual -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    
+    <!-- ==========================================
+                    HEADER
+    =========================================== -->
+
+    <header>
+        <div class="contenido-header">
+    
+            <!-- Bloque de identidad de la marca -->
+        <div class="logo">
+    
+            <img src="img/Nutribox (1).png" alt="Logo NutriBox Escolar">
+    
+        </div>
+    
+        <!-- Menú de navegación con anclajes internos (#) para desplazarse en la misma página -->
+        <nav>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#beneficios">Beneficios</a></li>
+                <li><a href="#planes">Planes</a></li>
+                <li><a href="#menu">Menú</a></li>
+                <li><a href="#seguridad">Seguridad</a></li>
+                <li><a href="#testimonios">Testimonios</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+    
+            <!-- Botón de llamado a la acción prioritario en el menú -->
+            <a href="#contacto" class="btn-nav">Suscribirse </a>
+        </nav>
+        </div>
+    </header>
+
+
+    <!-- ==========================================
+                    CONTENIDO PRINCIPAL
+    =========================================== -->
+
+    <main>
+
+        <!-- ==========================================
+                        HERO
+        =========================================== -->
+
+<section class="hero" id="inicio">
+    <div class="contenido-hero">
+
+        <!-- Bloque de texto persuasivo y botones de conversión rápidos -->
+        <div class="hero-texto">
+
+            <span class="etiqueta">🍎 Alimentación saludable para cada etapa escolar</span>
+            <h1>Loncheras saludables que acompañan el crecimiento de cada estudiante. </h1>
+            <p>NutriBox Escolar ofrece planes de alimentación balanceada para estudiantes de nivel básico y medio.
+                Nuestro servicio permite personalizar cada lonchera según alergias, preferencias alimentarias y edad,
+                garantizando entregas puntuales y una alimentación segura durante toda la semana escolar.</p>
+
+            <div class="hero-botones">
+                <a href="#planes" class="btn-principal" id="btnPlanes">Ver planes</a>
+                <a href="#contacto" class="btn-secundario">Solicitar información</a>
+            </div>
+
+        </div>
+
+
+        <!-- Tarjetas rápidas integradas en el Hero para destacar pilares clave de la marca -->
+        <div class="hero-beneficios">
+
+            <article>
+                <span class="material-symbols-outlined">restaurant</span>
+
+                <h3>Menús balanceados</h3>
+                <p>Preparados con ingredientes frescos y porciones adecuadas para cada edad.</p>
+            </article>
+
+            <article>
+                <span class="material-symbols-outlined">local_shipping</span>
+                <h3>Entrega puntual</h3>
+                <p>Distribución organizada directamente en el centro educativo.</p>
+            </article>
+
+            <article>
+                <span class="material-symbols-outlined">health_and_safety</span>
+                <h3>Control de alergias</h3>
+                <p>Cada lonchera respeta las restricciones alimentarias registradas.</p>
+            </article>
+
+        </div>
+
+
+        <!-- Imagen principal del Hero que refuerza visualmente el servicio -->
+        <div class="hero-imagen">
+            <img src="img/hero-lonchera.jpg"
+                alt="Estudiante sosteniendo una lonchera saludable preparada por NutriBox Escolar">
+
+        </div>
+    </div>
+</section>
+
+
+        <!-- ==========================================
+                    ESTADÍSTICAS
+        =========================================== -->
+
+        <section class="estadisticas">
+        
+            <div class="contenedor-estadisticas">
+        
+                <article class="dato">
+        
+                    <span class="material-symbols-outlined">groups </span>
+                    <h3>350+</h3>
+                    <p>Familias suscritas</p>
+        
+
+                    <!-- Artículos independientes para estructurar cada métrica de éxito -->
+                </article>
+        
+                <article class="dato">
+        
+                    <span class="material-symbols-outlined">school</span>
+                    <h3>18</h3>
+                    <p>Centros educativos afiliados</p>
+        
+                </article>
+        
+                <article class="dato">
+        
+                    <span class="material-symbols-outlined">lunch_dining</span>
+                    <h3>25</h3>
+                    <p>Menús balanceados</p>
+        
+                </article>
+        
+                <article class="dato">
+                    <span class="material-symbols-outlined">local_shipping</span>
+                    <h3>98%</h3>
+                    <p>Entregas puntuales</p>
+        
+                </article>
+            </div>
+        </section>
+
+
+
+        <!--==========================================
+                        BENEFICIOS
+        ===========================================-->
+
+<section class="beneficios" id="beneficios">
+
+    <div class="titulo-seccion">
+
+        <span>¿Por qué elegir NutriBox?</span>
+
+        <h2>Todo lo que una familia necesita para una alimentación escolar sin preocupaciones.</h2>
+
+        <p>
+            Nuestro servicio está diseñado para facilitar la rutina diaria de las familias, ofreciendo
+            loncheras saludables, seguras y adaptadas a las necesidades de cada estudiante.
+        </p>
+
+    </div>
+
+
+    <!-- Grid de beneficios en formato de tarjetas semánticas (article) -->
+    <div class="contenedor-beneficios">
+
+        <!-- Beneficio 1 -->
+
+        <article class="beneficio-card">
+
+            <span class="material-symbols-outlined">
+
+                restaurant
+
+            </span>
+
+            <h3>Menús equilibrados</h3>
+
+            <p>
+                Cada lonchera es preparada con ingredientes frescos y un equilibrio adecuado de proteínas,
+                frutas, vegetales y cereales para contribuir al desarrollo y rendimiento escolar.
+            </p>
+
+        </article>
+
+        <!-- Beneficio 2 -->
+
+        <article class="beneficio-card">
+
+            <span class="material-symbols-outlined">
+
+                health_and_safety
+
+            </span>
+
+            <h3>Control de alergias</h3>
+
+            <p>
+                Registramos restricciones alimentarias y adaptamos los menús para evitar ingredientes no
+                permitidos, brindando mayor seguridad y tranquilidad a las familias.
+            </p>
+
+        </article>
+
+        <!-- Beneficio 3 -->
+
+        <article class="beneficio-card">
+
+            <span class="material-symbols-outlined">
+
+                local_shipping
+
+            </span>
+
+            <h3>Entregas puntuales</h3>
+
+            <p>
+                Organizamos rutas de distribución hacia los centros educativos para que cada estudiante
+                reciba su lonchera en el horario establecido y en óptimas condiciones.
+            </p>
+
+        </article>
+
+        <!-- Beneficio 4 -->
+
+        <article class="beneficio-card">
+
+            <span class="material-symbols-outlined">
+
+                family_restroom
+
+            </span>
+
+            <h3>Más tiempo en familia</h3>
+
+            <p>
+                Reducimos el tiempo que los padres dedican a preparar loncheras cada mañana, permitiéndoles
+                concentrarse en compartir momentos de calidad con sus hijos.
+            </p>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+
+         <!-- ==========================================
+                    PLANES
+        =========================================== -->
+
+        <section class="planes" id="planes">
+
+            <div class="titulo-seccion">
+                <span>Nuestros planes</span>
+                <h2>Encuentra la lonchera ideal para cada estudiante</h2>
+                <p>Cada plan ha sido diseñado considerando la edad, el nivel de actividad física y las necesidades alimentarias de los estudiantes.</p>
+            </div>
+
+            <div class="contenedor-planes">
+
+                <!-- PLAN 1 -->
+
+                <article class="tarjeta-plan">
+                
+                    <span class="badge">Preescolar</span>
+                
+                    <img src="img/plan-mini.jpg" alt="Lonchera Mini">
+                
+                    <div class="contenido-plan">
+                
+                        <h3>Nutri Mini</h3>
+                
+                        <p><strong>Público:</strong> 3 a 5 años</p>
+                
+                        <p><strong>Frecuencia:</strong> 3 días por semana</p>
+                
+                        <p>Menús suaves y porciones adaptadas para los más pequeños.</p>
+
+                        <p class="precio">RD$650 <span>semanal</span></p>
+                
+                        <a href="#contacto" class="btn-plan" data-plan="Nutri Mini">Elegir plan</a>
+                
+                    </div>
+                </article>
+
+
+                <!-- PLAN 2 -->
+
+                <article class="tarjeta-plan">
+                
+                    <span class="badge">Básico</span>
+                
+                    <img src="img/plan-junior.jpg" alt="Lonchera Junior">
+                
+                    <div class="contenido-plan">
+                
+                        <h3>Nutri Junior</h3>
+                
+                        <p><strong>Público:</strong> 6 a 9 años</p>
+                        <p><strong>Frecuencia:</strong> 5 días por semana</p>
+                
+                        <p>Alimentación equilibrada para acompañar el desarrollo escolar.</p>
+
+                        <p class="precio">RD$850 <span>semanal</span></p>
+                
+                        <a href="#contacto" class="btn-plan" data-plan="Nutri Junior">Elegir plan</a>
+                    </div>
+                </article>
+
+
+                <!-- PLAN DESTACADO -->
+
+                <article class="tarjeta-plan destacado">
+                
+                    <span class="badge-popular">⭐ Más solicitado</span>
+                
+                    <img src="img/plan-plus.jpg" alt="Lonchera Escolar Plus">
+                
+                    <div class="contenido-plan">
+                
+                
+                        <h3>Escolar Plus</h3>
+                
+                        <p><strong>Público:</strong> 10 a 13 años</p>
+                        <p><strong>Frecuencia:</strong> 5 días por semana</p>
+                
+                        <p>Menús variados con mayor aporte energético y frutas frescas todos los días.</p>
+
+                        <p class="precio">RD$950 <span>semanal</span></p>
+                
+                        <a href="#contacto" class="btn-plan" data-plan="Escolar Plus"> Elegir plan</a>
+                
+                    </div>
+                </article>
+
+
+
+                <!-- PLAN 4 -->
+
+                <article class="tarjeta-plan">
+                
+                    <span class="badge">Deportivo</span>
+                
+                    <img src="img/plan-sport.jpg" alt="Lonchera Sport">
+                
+                    <div class="contenido-plan">
+                
+                        <h3>Nutri Sport</h3>
+                
+                        <p><strong>Público:</strong> Estudiantes deportistas</p>
+                        <p><strong>Frecuencia:</strong> 5 días por semana</p>
+                
+                        <p>Mayor aporte de proteínas y energía para actividades deportivas.</p>
+
+                        <p class="precio">RD$1,100 <span>semanal</span></p>
+                
+                        <a href="#contacto" class="btn-plan" data-plan="Nutri Sport">Elegir plan</a>
+                
+                    </div>
+                </article>
+
+
+
+                <!-- PLAN 5 -->
+
+                <article class="tarjeta-plan">
+
+                    <span class="badge">Especial</span>
+
+                    <img src="img/plan-especial.jpg"
+                        alt="Lonchera Especial">
+
+                    <div class="contenido-plan">
+
+                        <h3>Nutri Care</h3>
+
+                        <p><strong>Público:</strong> Restricciones alimentarias</p>
+                        <p><strong>Frecuencia:</strong> Personalizable</p>
+
+                        <p>Preparación personalizada para estudiantes con alergias o necesidades específicas.</p>
+
+                        <p class="desde-precio">Desde</p>
+                        <p class="precio">RD$1,200 <span>semanal</span></p>
+
+                        <div class="etiquetas-plan">
+                            <span class="tag-alergia">Sin lactosa</span>
+                            <span class="tag-alergia">Sin gluten</span>
+                            <span class="tag-alergia tag-seguro">Apto alergias</span>
+                        </div>
+
+                        <a href="#contacto" class="btn-plan" data-plan="Nutri Care">Elegir plan</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+
+
+        <!--==========================================
+                    MENÚ SEMANAL
+        ===========================================-->
+
+        <section class="menu-semanal" id="menu">
+        
+            <div class="titulo-seccion">
+        
+                <span>Menú semanal</span>
+                <h2>Una alimentación variada durante toda la semana</h2>
+                <p>Cada menú combina frutas, vegetales, cereales y proteínas para ofrecer una alimentación balanceada, adaptada
+                    a la jornada escolar.</p>
+        
+            </div>
+        
+            <div class="contenido-menu">
+        
+                <div class="imagen-menu">
+        
+                    <img src="img/menu-semanal.jpg" alt="Loncheras saludables preparadas para la semana">
+        
+                </div>
+        
+                <div>
+        
+                    <div class="info-menu">
+        
+                        <span class="material-symbols-outlined">restaurant</span>
+        
+                        <p>Todos los menús son revisados semanalmente para ofrecer variedad nutricional y evitar la repetición
+                            de
+                            alimentos.</p>
+        
+                    </div>
+
+        
+                    <!-- Estructura tabular semántica para la agenda alimenticia de lunes a viernes -->
+                    <div class="tabla-menu">
+        
+                        <table>
+                            <caption>Menú semanal sugerido</caption> <!-- Título accesible para la tabla -->
+                            <thead>
+        
+                                <tr>
+                                    <th>Día</th>
+                                    <th>Menú</th>
+                                </tr>
+        
+                            </thead>
+        
+                            <tbody>
+                                <tr>
+                                    <td>Lunes</td>
+                                    <td>Sándwich integral de pollo, manzana y yogurt natural.</td>
+                                </tr>
+        
+                                <tr>
+                                    <td>Martes</td>
+                                    <td>Wrap de pavo, zanahorias baby y jugo natural.</td>
+                                </tr>
+        
+                                <tr>
+                                    <td>Miércoles</td>
+                                    <td>Ensalada de pasta, queso bajo en grasa y uvas.</td>
+                                </tr>
+        
+                                <tr>
+                                    <td>Jueves</td>
+                                    <td>Mini hamburguesa de pollo con vegetales y fruta.</td>
+                                </tr>
+        
+                                <tr>
+                                    <td>Viernes</td>
+                                    <td>Pizza saludable de vegetales con batido de frutas.</td>
+                                </tr>
+                            </tbody>
+        
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+
+
+        <!--==========================================
+                SEGURIDAD ALIMENTARIA
+        ===========================================-->
+
+        <section class="seguridad" id="seguridad">
+
+            <div class="titulo-seccion">
+
+                <span>Seguridad alimentaria</span>
+                <h2>La tranquilidad de las familias es nuestra prioridad</h2>
+                
+            </div>
+
+            <div class="contenido-seguridad">
+
+                <div class="imagen-seguridad">
+                    <img src="img/seguridad.jpg"
+                        alt="Preparación higiénica de alimentos">
+
+                </div>
+                <div class="texto-seguridad">
+
+                    <article>
+                        <span class="material-symbols-outlined">verified </span>
+                        <h3>Ingredientes frescos</h3>
+                        <p> Seleccionamos productos frescos diariamente para garantizar calidad y sabor.</p>
+                    </article>
+
+
+                    <!-- Bloques individuales explicativos de los estándares de higiene -->
+                    <article>
+
+                        <span class="material-symbols-outlined">health_and_safety</span>
+                        <h3>Control de higiene</h3>
+                        <p>Seguimos protocolos de manipulación segura durante todo el proceso de preparación.</p>
+
+                    </article>
+
+                    <article>
+
+                        <span class="material-symbols-outlined">allergy</span>
+                        <h3>Control de alergias</h3>
+                        <p>Cada pedido se identifica para evitar contaminación cruzada y proteger la salud del estudiante.</p>
+
+                    </article>
+
+                    <article>
+
+                        <span class="material-symbols-outlined">local_shipping</span>
+                        <h3>Entrega puntual</h3>
+                        <p>Organizamos rutas escolares para entregar cada lonchera antes del recreo.</p>
+
+                    </article>
+                </div>
+            </div>
+        </section>
+
+
+
+                <!--==========================================
+                    TESTIMONIOS
+        ===========================================-->
+
+        <section class="testimonios" id="testimonios">
+
+            <div class="titulo-seccion">
+
+                <span>Experiencias</span>
+
+                <h2>Familias que ya forman parte de NutriBox Escolar</h2>
+
+                <p>Padres y madres que confiaron en nuestro servicio comparten cómo NutriBox Escolar ha facilitado la alimentación diaria de sus hijos.</p>
+
+            </div>
+
+            <div class="contenedor-testimonios">
+
+                <!-- Testimonio 1 -->
+
+                <article class="card-testimonio">
+
+                    <img src="img/madre1.jpg"
+                        alt="Madre satisfecha con el servicio">
+
+                    <div class="estrellas">★★★★★</div>
+
+                    <p>"Ahora mi hijo lleva una lonchera saludable todos los días sin que tenga que preocuparme por prepararla antes de salir al trabajo."</p>
+                    <h3>Paula Gómez</h3>
+                    <div class="fecha">Cliente desde 2025</div>
+                    <span>Colegio San Marcos</span>
+
+                </article>
+
+                <!-- Testimonio 2 -->
+
+                <article class="card-testimonio">
+
+                    <img src="img/padre1.jpg"
+                        alt="Padre satisfecho">
+
+                    <div class="estrellas">★★★★★ </div>
+
+                    <p>"El control de alergias nos dio mucha tranquilidad. Además, las entregas siempre llegan a tiempo."</p>
+                    <h3>José Martínez</h3>
+                    <div class="fecha">Cliente desde 2023</div>
+                    <span>Centro Educativo Los Pinos</span>
+
+                </article>
+
+                <!-- Testimonio 3 -->
+
+                <article class="card-testimonio">
+
+                    <img src="img/madre2.jpg"
+                        alt="Madre recomendando NutriBox Escolar">
+
+                    <div class="estrellas">★★★★★ </div>
+
+                    <p>"Mi hija disfruta cada menú y nosotros ahorramos muchísimo tiempo durante la semana."</p>
+                    <h3>Ana Perez</h3>
+                    <div class="fecha">Cliente desde 2024</div>
+                    <span>Colegio Nuevo Horizonte</span>
+
+                </article>
+            </div>
+        </section>
+
+
+
+                <!--==========================================
+                    CONTACTO
+        ===========================================-->
+
+        <section class="contacto" id="contacto">
+
+            <div class="titulo-seccion">
+
+                <span>Contacto</span>
+                <h2>Solicita el plan ideal para tu familia</h2>
+                <p> Completa el formulario y uno de nuestros asesores se comunicará contigo para ayudarte a elegir el plan más adecuado. </p>
+
+            </div>
+
+            <div class="contenido-contacto">
+
+                <!-- Información -->
+
+                <aside class="info-contacto">
+
+                    <h3>Información de contacto</h3>
+                    <p>
+                        <span class="material-symbols-outlined">location_on </span>
+                        Santo Domingo, República Dominicana
+                    </p>
+
+                    <p>
+                        <span class="material-symbols-outlined">call</span>
+
+                        (809) 587-4625
+                    </p>
+
+                    <p>
+                        <span class="material-symbols-outlined">mail</span>
+
+                        contacto@nutriboxescolar.com
+                    </p>
+
+                    <p>
+
+                        <span class="material-symbols-outlined">schedule</span>
+
+                        Lunes a Viernes
+                        <br>
+                        8:00 a.m. - 5:00 p.m.
+
+                    </p>
+
+                <!-- }Mapa Real Interactivo -->
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d121090.56749465928!2d-70.02928191966431!3d18.480024536315156!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8eaf89f1107ea5ab%3A0xd6c587b82715c164!2sSanto%20Domingo!5e0!3m2!1ses!2sdo!4v1784338847681!5m2!1ses!2sdo"
+                        width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="strict-origin-when-cross-origin"></iframe>
+
+                </aside>
+
+
+                <!-- Formulario -->
+
+                <form class="formulario" id="formularioSolicitud">
+
+                    <div class="campo">
+
+                        <label for="nombre">Nombre completo</label>
+                        <input type="text" id="nombre" name="nombre" placeholder="Ej. María Rodríguez" required>
+
+                    </div>
+
+                    <div class="campo">
+
+                        <label for="correo">Correo electrónico</label>
+                        <input type="email" id="correo" name="correo" placeholder="ejemplo@email.com" required>
+
+                    </div>
+
+                    <div class="campo">
+
+                        <label for="telefono">Teléfono</label>
+                        <input type="tel" id="telefono" name="telefono" placeholder="809-000-0000" required>
+
+                    </div>
+
+                    <div class="campo">
+
+                        <label for="centro">Centro educativo</label>
+                        <input type="text" id="centro" name="centro" placeholder="Nombre del centro" required>
+
+                    </div>
+
+                    <div class="campo">
+
+                        <label for="plan">Plan de interés</label>
+
+                        <select id="plan" name="plan" required>
+                            <option value="" selected disabled>Seleccione una opción</option>
+                            <option>Nutri Mini</option>
+                            <option>Nutri Junior</option>
+                            <option>Escolar Plus</option>
+                            <option>Nutri Sport</option>
+                            <option>Nutri Care</option>
+                        </select>
+
+                    </div>
+
+                    <div class="campo">
+
+                        <label for="restricciones">Restricciones alimentarias</label>
+                        <textarea id="restricciones" name="restricciones" placeholder="Indique alergias o alimentos que deban evitarse..."></textarea>
+
+                    </div>
+
+                    <button type="submit" class="btn-principal" id="btnEnviar">Enviar solicitud</button>
+
+                </form>
+                <div id="mensajeConfirmacion"></div>
+            </div>
+        </section>
+
+            <!--==========================================
+            LLAMADO A LA ACCIÓN
+===========================================-->
+
+<section class="cta-final">
+
+    <div class="cta-contenido">
+
+        <div class="cta-texto">
+
+            <span>Empieza hoy</span>
+
+            <h2>Brinda a tus hijos una alimentación saludable durante toda la semana escolar.</h2>
+
+            <p>Personaliza el plan según la edad, las preferencias alimentarias y las necesidades nutricionales de cada estudiante. Nosotros nos encargamos del resto.</p>
+
+            <a href="#contacto" class="btn-principal"> Solicitar información</a>
+
+        </div>
+
+        <div class="cta-imagen">
+
+            <img src="img/cta-familia.jpg"
+                 alt="Madre e hijo disfrutando una alimentación saludable">
+
+        </div>
+
+    </div>
+
+</section>
+
+    </main>
+
+    <!--==========================================
+                    FOOTER
+    ===========================================-->
+
+    <footer>
+
+        <div class="footer-contenido">
+
+            <div>
+                <img src="img/logo.png"
+                    alt="Logo NutriBox Escolar"
+                    class="logo-footer">
+            </div>
+
+            <div>
+
+                <h3>Enlaces</h3>
+
+                <ul>
+
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#planes">Planes</a></li>
+                    <li><a href="#menu">Menú</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+
+                </ul>
+
+            </div>
+
+            <div>
+
+                <h3>Contacto</h3>
+                <p>(809) 555-2025</p>
+                <p>contacto@nutriboxescolar.com</p>
+                <p>Santo Domingo, República Dominicana</p>
+
+            </div>
+
+            <div>
+
+                <h3>Síguenos</h3>
+                <p>Instagram</p>
+                <p>Facebook</p>
+                <p>TikTok</p>
+
+            </div>
+
+        </div>
+
+        <hr><!-- Línea divisoria decorativa y semántica para separar el copyright -->
+        <div class="copyright">
+            <p>
+            
+                Diseñado para ofrecer una experiencia digital clara, accesible y confiable para las familias dominicanas.
+            
+            </p>
+
+            <p>© 2026 NutriBox Escolar. Todos los derechos reservados.</p>
+
+        </div>
+
+    </footer>
+
+    <!-- Vinculación con el archivo JavaScript para la interactividad del sitio -->
+    <script src="script.js"></script>
+
+</body>
+</html>
